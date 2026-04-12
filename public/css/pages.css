@@ -1,0 +1,392 @@
+/* ========================================
+   PAGES STYLES - HAPUS-AGEN & ONBOARDING
+   ======================================== */
+
+/* HAPUS-AGEN PAGE */
+.hapus-agen-container {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 18px 44px rgba(15, 23, 42, 0.06);
+}
+
+.hapus-agen-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1f2937;
+    margin-bottom: 24px;
+}
+
+.agent-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.agent-table thead tr {
+    background: #f4f7fb;
+    border-bottom: 2px solid #e3e8ef;
+}
+
+.agent-table th {
+    padding: 16px 18px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 700;
+    color: #4b5563;
+}
+
+.agent-table tbody tr {
+    border-bottom: 1px solid #e3e8ef;
+}
+
+.agent-table td {
+    padding: 16px 18px;
+    font-size: 14px;
+    color: #3f4754;
+}
+
+.agent-table tbody tr:hover {
+    background: #fbfcfe;
+}
+
+.btn-delete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 100px;
+    height: 40px;
+    border: 2px solid #eb3a34;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #eb3a34;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.btn-delete:hover {
+    background: #eb3a34;
+    color: #ffffff;
+}
+
+/* Agent Status Badge */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    font-size: 13px;
+}
+
+.status-badge.active {
+    background: #e4f6f1;
+    color: #31b38c;
+}
+
+.status-badge.inactive {
+    background: #fde9e7;
+    color: #eb3a34;
+}
+
+/* ONBOARDING PAGE */
+.onboarding-container {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 18px 44px rgba(15, 23, 42, 0.06);
+}
+
+.onboarding-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1f2937;
+    margin-bottom: 28px;
+}
+
+.onboarding-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.onboarding-step {
+    border-radius: 16px;
+    padding: 24px;
+    background: #f4f7fb;
+    border-left: 5px solid #1d63b2;
+    transition: all 0.18s ease;
+}
+
+.onboarding-step:hover {
+    background: #e7f0fb;
+    transform: translateY(-2px);
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #1d63b2;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.step-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.step-description {
+    font-size: 13px;
+    color: #7c8798;
+    line-height: 1.5;
+}
+
+.onboarding-checklist {
+    background: #f4f7fb;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.checklist-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 16px;
+}
+
+.checklist-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e3e8ef;
+}
+
+.checklist-item:last-child {
+    border-bottom: 0;
+}
+
+.checklist-checkbox {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d0d8e0;
+    border-radius: 6px;
+    cursor: pointer;
+    accent-color: #1d63b2;
+}
+
+.checklist-text {
+    font-size: 14px;
+    color: #3f4754;
+}
+/* AGENT DETAIL MODAL */
+.modal-dialog-left {
+    margin: 0 !important;
+    position: fixed !important;
+    left: auto !important;
+    right: 20px !important;
+    top: 10 !important;
+    bottom: 10 !important;
+    width: 80vw !important;
+    max-width: 100% !important;
+    height: 95vh !important;
+    margin-top: 20px !important;
+    display: flex !important;
+    align-items: stretch !important;
+    z-index: 1050 !important;
+    border-radius: 12px 0 0 12px;
+}
+
+.modal-dialog-left .modal-content {
+    border-radius: 12px 0 0 12px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#agentDetailModal .modal-body {
+    padding: 24px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+#agentDetailModal.modal .modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+#agentDetailModal .modal-header {
+    border-bottom: 1px solid #e3e8ef;
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+#agentDetailModal .modal-header .modal-title {
+    font-weight: 800;
+    font-size: 18px;
+    color: #1f2937;
+}
+
+#agentDetailModal .modal-footer {
+    border-top: 1px solid #e3e8ef;
+    padding: 16px 20px;
+    background: #f9fafb;
+    flex-shrink: 0;
+}
+
+.agent-detail-section {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e3e8ef;
+}
+
+.agent-detail-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 16px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-item.full-width {
+    grid-column: 1 / -1;
+}
+
+.detail-label {
+    font-size: 13px;
+    color: #7c8798;
+    font-weight: 600;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detail-value {
+    font-size: 14px;
+    color: #3f4754;
+    font-weight: 500;
+}
+
+.detail-value.badge-success {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 4px 12px;
+    border-radius: 4px;
+    background: #e4f6f1;
+    color: #31b38c;
+    font-weight: 600;
+}
+
+.detail-value.badge-danger {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 4px 12px;
+    border-radius: 4px;
+    background: #fde9e7;
+    color: #eb3a34;
+    font-weight: 600;
+}
+
+.detail-value.badge-warning {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 4px 12px;
+    border-radius: 4px;
+    background: #fef3c7;
+    color: #f59e0b;
+    font-weight: 600;
+}
+
+.document-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.doc-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.doc-label {
+    font-size: 13px;
+    color: #7c8798;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.doc-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e3e8ef;
+}
+
+@media (max-width: 768px) {
+    .onboarding-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .agent-table {
+        font-size: 12px;
+    }
+
+    .agent-table th,
+    .agent-table td {
+        padding: 12px;
+    }
+
+    .btn-delete {
+        min-width: 80px;
+        height: 36px;
+        font-size: 12px;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .document-section {
+        grid-template-columns: 1fr;
+    }
+}

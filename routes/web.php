@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PageController;
 
 /*
 |--------------------------------------------------------------------------
@@ -13,14 +14,6 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
-
-Route::get('/penghapusan-agen', function () {
-    return view('form-penghapusan');
-});
-
-Route::get('/form-penghapusan', function () {
-    return view('form-penghapusan');
-});
+Route::get('/', [PageController::class, 'dashboard'])->name('dashboard');
+Route::get('/hapus-agen', [PageController::class, 'hapusAgen'])->name('hapus-agen');
+Route::get('/onboarding', [PageController::class, 'onboarding'])->name('onboarding');
