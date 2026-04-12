@@ -53,6 +53,10 @@
                                 data-skor-nasabah-rekomendasi="{{ $submission['skor_nasabah_rekomendasi'] }}"
                                 data-store-photo="{{ $submission['store_photo'] }}"
                                 data-document-photo="{{ $submission['document_photo'] }}"
+                                data-business-address-document="{{ $submission['business_address_document'] }}"
+                                data-pks-document="{{ $submission['pks_document'] }}"
+                                data-visit-photo="{{ $submission['visit_photo'] }}"
+                                data-visit-notes="{{ $submission['visit_notes'] }}"
                                 data-map-url="{{ $submission['map_url'] }}">Detail</button>
                         </td>
                     </tr>
@@ -152,8 +156,8 @@
 
                 <div class="agent-detail-section">
                     <div class="section-title">Lokasi Agen</div>
-                    <div class="location-grid">
-                        <div class="detail-grid" id="locationInfo">
+                    <div class="location-grid row">
+                        <div class="detail-grid col-lg-6" id="locationInfo">
                             <div class="detail-item full-width">
                                 <span class="detail-label">Alamat Usaha</span>
                                 <span class="detail-value">-</span>
@@ -175,9 +179,9 @@
                                 <span class="detail-value">-</span>
                             </div>
                         </div>
-                        <div class="map-container">
+                        <div class="map-container  col-lg-6">
                             <div class="map-label">Lokasi</div>
-                            <iframe id="locationMap" class="location-map" src="" frameborder="0" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                            <iframe id="locationMap" class="location-map" src="" frameborder="0" style="border:0; width: 100%; " allowfullscreen="" loading="lazy"></iframe>
                         </div>
                     </div>
                 </div>
@@ -223,12 +227,76 @@
                             <div class="doc-label">Foto Usaha (Tampak Dalam)</div>
                             <img id="documentPhoto" src="assets/images/Brilink1.png" alt="Foto Dokumen" class="doc-image">
                         </div>
+                        <div class="doc-group">
+                            <div class="doc-label">Foto Surat Izin Usaha</div>
+                            <img id="businessAddressDocument" src="assets/images/Brilink1.png" alt="Surat Izin Usaha" class="doc-image">
+                        </div>
+                        <div class="doc-group">
+                            <div class="doc-label">Dokumen PKS</div>
+                            <a id="downloadPKS" class="btn-download" title="Download Dokumen PKS" href="#" download>
+                                <div><i class="fas fa-download"></i></div>
+                                <div>Unduh Dokumen</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="agent-detail-section">
+                    <div class="section-title">Data Kunjungan</div>
+                    <div class="visit-section-form">
+                        <div class="visit-upload-group">
+                            <div class="visit-form-label">Foto Kunjungan</div>
+                            <div class="upload-file-wrapper">
+                                <label class="upload-file-label">
+                                    <span class="upload-file-text">Upload File<span class="required">*</span></span>
+                                    <input type="file" id="visitPhotoUpload" class="upload-file-input" accept=".jpg,.jpeg,.png" style="display: none;">
+                                    <div class="file-input-display" id="visitPhotoDisplay">Choose File</div>
+                                </label>
+                                <button type="button" class="btn-upload" id="visitUploadBtn">Upload</button>
+                            </div>
+                            <div class="file-info">File (type: jpeg, png) maksimal 2MB</div>
+                        </div>
+                        <div class="visit-notes-input-group">
+                            <div class="visit-form-label">Catatan Kunjungan</div>
+                            <textarea id="visitNotesInput" class="visit-notes-textarea" placeholder="Tuliskan catatan kunjungan"></textarea>
+                        </div>
                     </div>
                 </div>
             </div>
             <div class="modal-footer" style="border-top: 1px solid #e3e8ef; padding: 16px 20px; background: #f9fafb;">
                 <button type="button" class="btn btn-secondary" data-dismiss="modal" style="border: 1px solid #d0d8e0; background: white; color: #3f4754; font-weight: 600; border-radius: 8px;">Kembali</button>
                 <button type="button" class="btn btn-primary" style="background: #1d63b2; border: none; font-weight: 600; border-radius: 8px;">Simpan</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Toast Notification -->
+<div id="successToast" class="toast-container">
+    <div class="toast-content">
+        <i class="fas fa-check-circle"></i>
+        <span>Berhasil menyimpan data kunjungan</span>
+    </div>
+</div>
+
+<!-- Konfirmasi Simpan Data Modal -->
+<div class="modal fade" id="confirmSaveModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="confirm-modal-content">
+                    <div class="confirm-modal-icon">
+                        <img src="{{ asset('assets/icons/informasi.png') }}" alt="Konfirmasi">
+                    </div>
+                    <h5 class="confirm-modal-title">Konfirmasi Simpan Data</h5>
+                    <p class="confirm-modal-text">
+                        Apakah Anda yakin menyimpan data kunjungan dan megakuisisi Agen sebagai kelolaan?
+                    </p>
+                    <div class="confirm-modal-buttons">
+                        <button type="button" class="confirm-btn cancel" data-dismiss="modal">Periksa Kembali</button>
+                        <button type="button" class="confirm-btn save" data-dismiss="modal">Simpan</button>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -275,6 +343,10 @@
         var skorNasabah = button.data('skor-nasabah-rekomendasi');
         var storePhoto = button.data('store-photo');
         var documentPhoto = button.data('document-photo');
+        var businessAddressDocument = button.data('business-address-document');
+        var pksDocument = button.data('pks-document');
+        var visitPhoto = button.data('visit-photo');
+        var visitNotes = button.data('visit-notes');
         var mapUrl = button.data('map-url');
 
         console.log('Agent data:', agentName, agentId);
@@ -338,7 +410,54 @@
         // Populate Documents
         modal.find('#storePhoto').attr('src', '{{ asset('') }}' + storePhoto);
         modal.find('#documentPhoto').attr('src', '{{ asset('') }}' + documentPhoto);
+        modal.find('#businessAddressDocument').attr('src', '{{ asset('') }}' + businessAddressDocument);
+        var pksDlLink = modal.find('#downloadPKS');
+        pksDlLink.attr('href', '{{ asset('') }}' + pksDocument);
+
+        // Populate Visit Data
+        modal.find('#visitNotesInput').val(visitNotes);
+
+        // Reset file input
+        modal.find('#visitPhotoUpload').val('');
+        modal.find('#visitPhotoDisplay').text('Choose File');
+
+        // Handle file input change
+        modal.find('#visitPhotoUpload').off('change').on('change', function() {
+            var fileName = $(this).val().split('\\').pop() || 'Choose File';
+            modal.find('#visitPhotoDisplay').text(fileName);
+        });
+
+        // Handle display click to open file input
+        modal.find('#visitPhotoDisplay').off('click').on('click', function() {
+            modal.find('#visitPhotoUpload').click();
+        });
+
+        // Handle Simpan button click to show confirmation modal
+        modal.find('.modal-footer .btn-primary').off('click').on('click', function() {
+            $('#agentDetailModal').modal('hide');
+            setTimeout(function() {
+                $('#confirmSaveModal').modal('show');
+            }, 500);
+        });
+
+        // Handle confirmation save button
+        $('#confirmSaveModal').off('shown.bs.modal').on('shown.bs.modal', function() {
+            var confirmModal = $(this);
+            confirmModal.find('.confirm-btn.save').off('click').on('click', function() {
+                confirmModal.modal('hide');
+                showSuccessToast();
+            });
+        });
     });
+
+    // Function to show success toast
+    function showSuccessToast() {
+        var toast = $('#successToast');
+        toast.addClass('show');
+        setTimeout(function() {
+            toast.removeClass('show');
+        }, 3000);
+    }
 
     $(function () {
         const table = $('#onboarding-table').DataTable({

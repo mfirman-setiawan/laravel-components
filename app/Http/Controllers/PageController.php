@@ -81,7 +81,9 @@ class PageController extends Controller
                 'handphone' => '081356748985', 'business_address' => 'Jl. Kebenaran Jaya 145, Jonggol, Jonggol, Kab. Bogor',
                 'address' => 'Jl. Kebenaran Jaya 145, Jonggol, Jonggol, Kab. Bogor', 'district' => 'Jonggol', 'city' => 'Kab. Bogor', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Valid', 'scoring_location' => 'Medium', 'skor_simpanan' => 'Medium', 'skor_pinjaman' => 'High', 'skor_nasabah_rekomendasi' => 'Low',
-                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3891,106.8202'
+                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3891,106.8202',
+                'business_address_document' => 'assets/images/doc_surat_izin.png', 'pks_document' => 'assets/files/pks_document.pdf',
+                'visit_photo' => 'assets/images/visit_photo_001.png', 'visit_notes' => 'Kunjungan dilakukan pada pukul 10:00 WIB. Lokasi usaha sesuai dengan dokumen. Kondisi toko rapi dan terorganisir dengan baik.'
             ],
             [
                 'date' => '16 Agu 2025', 'agent_name' => 'Aina Maulina Esa', 'agent_id' => 'A-002',
@@ -91,7 +93,9 @@ class PageController extends Controller
                 'handphone' => '08234567890', 'business_address' => 'Jl. Ahmad Yani 52, Jongol',
                 'address' => 'Jl. Ahmad Yani 52, Jongol, Cirebon', 'district' => 'Jongol', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Pending', 'scoring_location' => 'High', 'skor_simpanan' => 'High', 'skor_pinjaman' => 'Medium', 'skor_nasabah_rekomendasi' => 'High',
-                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2750,106.8200'
+                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2750,106.8200',
+                'business_address_document' => 'assets/images/doc_surat_izin_002.png', 'pks_document' => 'assets/files/pks_document_002.pdf',
+                'visit_photo' => 'assets/images/visit_photo_002.png', 'visit_notes' => 'Kunjungan belum dilakukan. Sedang menunggu jadwal komitmen pemilik usaha.'
             ],
             [
                 'date' => '15 Agu 2025', 'agent_name' => 'Jose Darmono', 'agent_id' => 'A-003',
@@ -101,7 +105,9 @@ class PageController extends Controller
                 'handphone' => '08345678901', 'business_address' => 'Jl. Diponegoro 78, Harking',
                 'address' => 'Jl. Diponegoro 78, Harking, Cirebon', 'district' => 'Harking', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Tidak Valid', 'validation_liveness' => 'Valid', 'scoring_location' => 'Low', 'skor_simpanan' => 'Low', 'skor_pinjaman' => 'Low', 'skor_nasabah_rekomendasi' => 'Low',
-                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3050,106.8300'
+                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3050,106.8300',
+                'business_address_document' => 'assets/images/doc_surat_izin_003.png', 'pks_document' => 'assets/files/pks_document_003.pdf',
+                'visit_photo' => 'assets/images/visit_photo_003.png', 'visit_notes' => 'Data validasi tidak sesuai. Dokumen tidak lengkap.'
             ],
             [
                 'date' => '14 Agu 2025', 'agent_name' => 'Harudin Bukhori', 'agent_id' => 'A-004',
@@ -111,7 +117,9 @@ class PageController extends Controller
                 'handphone' => '08456789012', 'business_address' => 'Jl. Sudirman 99, Jongol',
                 'address' => 'Jl. Sudirman 99, Jongol, Cirebon', 'district' => 'Jongol', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Valid', 'scoring_location' => 'Medium', 'skor_simpanan' => 'Medium', 'skor_pinjaman' => 'High', 'skor_nasabah_rekomendasi' => 'Medium',
-                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2900,106.8100'
+                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2900,106.8100',
+                'business_address_document' => 'assets/images/doc_surat_izin_004.png', 'pks_document' => 'assets/files/pks_document_004.pdf',
+                'visit_photo' => 'assets/images/visit_photo_004.png', 'visit_notes' => 'Kunjungan dilakukan pada pukul 14:30 WIB. Pemilik usaha responsif dan menyetujui program BRI Linking.'
             ],
             [
                 'date' => '12 Agu 2025', 'agent_name' => 'Mawar Janu', 'agent_id' => 'A-005',
@@ -121,7 +129,9 @@ class PageController extends Controller
                 'handphone' => '08567890123', 'business_address' => 'Jl. Gajah Mada 34, Jongol',
                 'address' => 'Jl. Gajah Mada 34, Jongol, Cirebon', 'district' => 'Jongol', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Pending', 'scoring_location' => 'High', 'skor_simpanan' => 'High', 'skor_pinjaman' => 'High', 'skor_nasabah_rekomendasi' => 'High',
-                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3150,106.8050'
+                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3150,106.8050',
+                'business_address_document' => 'assets/images/doc_surat_izin_005.png', 'pks_document' => 'assets/files/pks_document_005.pdf',
+                'visit_photo' => 'assets/images/visit_photo_005.png', 'visit_notes' => 'Jadwal kunjungan masih menunggu konfirmasi pemilik.'
             ],
             [
                 'date' => '10 Agu 2025', 'agent_name' => 'Rudi Hermawan', 'agent_id' => 'A-006',
@@ -131,7 +141,9 @@ class PageController extends Controller
                 'handphone' => '08678901234', 'business_address' => 'Jl. Hasanuddin 67, Jongol',
                 'address' => 'Jl. Hasanuddin 67, Jongol, Cirebon', 'district' => 'Jongol', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Valid', 'scoring_location' => 'Medium', 'skor_simpanan' => 'Medium', 'skor_pinjaman' => 'Medium', 'skor_nasabah_rekomendasi' => 'Medium',
-                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2850,106.8250'
+                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2850,106.8250',
+                'business_address_document' => 'assets/images/doc_surat_izin_006.png', 'pks_document' => 'assets/files/pks_document_006.pdf',
+                'visit_photo' => 'assets/images/visit_photo_006.png', 'visit_notes' => 'Kunjungan berhasil. Pemilik sudah menandatangani MOU.'
             ],
             [
                 'date' => '08 Agu 2025', 'agent_name' => 'Siti Nurhaliza', 'agent_id' => 'A-007',
@@ -141,7 +153,9 @@ class PageController extends Controller
                 'handphone' => '08789012345', 'business_address' => 'Jl. Kartini 45, Harking',
                 'address' => 'Jl. Kartini 45, Harking, Cirebon', 'district' => 'Harking', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Tidak Valid', 'validation_liveness' => 'Tidak Valid', 'scoring_location' => 'Low', 'skor_simpanan' => 'Low', 'skor_pinjaman' => 'Low', 'skor_nasabah_rekomendasi' => 'Low',
-                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3200,106.8150'
+                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3200,106.8150',
+                'business_address_document' => 'assets/images/doc_surat_izin_007.png', 'pks_document' => 'assets/files/pks_document_007.pdf',
+                'visit_photo' => 'assets/images/visit_photo_007.png', 'visit_notes' => 'Penolakan karena data tidak valid.'
             ],
             [
                 'date' => '05 Agu 2025', 'agent_name' => 'Ahmad Wijaya', 'agent_id' => 'A-008',
@@ -151,7 +165,9 @@ class PageController extends Controller
                 'handphone' => '08890123456', 'business_address' => 'Jl. Merdeka 12, Jongol',
                 'address' => 'Jl. Merdeka 12, Jongol, Cirebon', 'district' => 'Jongol', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Pending', 'scoring_location' => 'Medium', 'skor_simpanan' => 'Medium', 'skor_pinjaman' => 'Medium', 'skor_nasabah_rekomendasi' => 'High',
-                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3000,106.8350'
+                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.3000,106.8350',
+                'business_address_document' => 'assets/images/doc_surat_izin_008.png', 'pks_document' => 'assets/files/pks_document_008.pdf',
+                'visit_photo' => 'assets/images/visit_photo_008.png', 'visit_notes' => 'Menunggu jadwal kunjungan selanjutnya.'
             ],
             [
                 'date' => '03 Agu 2025', 'agent_name' => 'Dewi Santoso', 'agent_id' => 'A-009',
@@ -161,7 +177,9 @@ class PageController extends Controller
                 'handphone' => '08901234567', 'business_address' => 'Jl. Pemuda 56, Jongol',
                 'address' => 'Jl. Pemuda 56, Jongol, Cirebon', 'district' => 'Jongol', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Valid', 'scoring_location' => 'High', 'skor_simpanan' => 'High', 'skor_pinjaman' => 'High', 'skor_nasabah_rekomendasi' => 'High',
-                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2750,106.8400'
+                'store_photo' => 'assets/images/Brilink2.png', 'document_photo' => 'assets/images/Brilink1.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2750,106.8400',
+                'business_address_document' => 'assets/images/doc_surat_izin_009.png', 'pks_document' => 'assets/files/pks_document_009.pdf',
+                'visit_photo' => 'assets/images/visit_photo_009.png', 'visit_notes' => 'Kunjungan sukses. Semua dokumentasi lengkap dan sesuai.'
             ],
             [
                 'date' => '01 Agu 2025', 'agent_name' => 'Budi Santoso', 'agent_id' => 'A-010',
@@ -171,7 +189,9 @@ class PageController extends Controller
                 'handphone' => '08012345678', 'business_address' => 'Jl. Ahmad Yani 23, Jongol',
                 'address' => 'Jl. Ahmad Yani 23, Jongol, Cirebon', 'district' => 'Jongol', 'city' => 'Cirebon', 'province' => 'Jawa Barat',
                 'validation_dukcapil' => 'Valid', 'validation_liveness' => 'Valid', 'scoring_location' => 'High', 'skor_simpanan' => 'High', 'skor_pinjaman' => 'High', 'skor_nasabah_rekomendasi' => 'High',
-                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2900,106.8450'
+                'store_photo' => 'assets/images/Brilink1.png', 'document_photo' => 'assets/images/Brilink2.png', 'map_url' => 'https://maps.google.com/maps?q=-6.2900,106.8450',
+                'business_address_document' => 'assets/images/doc_surat_izin_010.png', 'pks_document' => 'assets/files/pks_document_010.pdf',
+                'visit_photo' => 'assets/images/visit_photo_010.png', 'visit_notes' => 'Kunjungan berhasil dilakukan. Status aktif dan siap beroperasi.'
             ],
         ];
 
